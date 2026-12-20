@@ -1,0 +1,12 @@
+/* Ana y Javier · 4.09.27 · Sevilla — variables de marca compartidas */
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&family=Special+Elite&display=swap");
+:root{
+--salvia:#8C9A6E;--verde:#3E5B4C;--hueso:#F4ECDF;--papel:#FBF7F0;--tinta:#2A2621;
+--buganvilla:#B0275F;--buganvilla-clara:#E27AA9;--rosa-raya:#F2D9DB;
+--amapola:#C9362C;--manzanilla:#EDBB3F;--aciano:#4F70B0;--lavanda:#8E7CB8;--olivo:#7D8A5E;
+--font-titulo:"Playfair Display",Georgia,serif;--font-texto:"EB Garamond",Georgia,serif;--font-mano:"Caveat",cursive;--font-maquina:"Special Elite",ui-monospace,monospace;
+--hojas:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='64' viewBox='0 0 48 64'%3E%3Cg id='l'%3E%3Cpath d='M12 4c9 8 9 22 0 30C3 26 3 12 12 4z' fill='%23E9E2CC'/%3E%3Cpath d='M12 11c4 5 4 13 0 18c-4-5-4-13 0-18z' fill='%23D98BAE'/%3E%3Cpath d='M12 9v28' stroke='%23E9E2CC' stroke-width='1.2'/%3E%3C/g%3E%3Cuse href='%23l' x='24' y='32'/%3E%3Cuse href='%23l' x='24' y='-32'/%3E%3C/svg%3E");
+--rayas:repeating-linear-gradient(90deg,#F2D9DB 0 22px,#C24F7A 22px 24px,#F2D9DB 24px 31px,#C24F7A 31px 32px,#F2D9DB 32px 44px);
+--rayas-verdes:repeating-linear-gradient(90deg,#F4ECDF 0 26px,#9DAA82 26px 50px);
+--lunares:radial-gradient(circle,#8A9150 0 26%,transparent 28%) 0 0/26px 26px,#F1ECDD;
+}
