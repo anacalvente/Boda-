@@ -146,8 +146,9 @@ h2{font:400 clamp(48px,12vw,68px)/1.1 var(--script);color:var(--acc);margin:0;le
 .texto p:last-child{margin-bottom:0}
 .hoteles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:28px 0}
 .hotel{background:var(--papel);border-radius:10px;padding:22px 16px;text-align:center;border:1px solid var(--line)}
+.hotel .acuarela{display:block;width:100%;height:auto;max-width:400px;aspect-ratio:1100/889;margin:0 auto 14px;mix-blend-mode:multiply}
 .hotel h3{font:500 17px/1.3 var(--serif);letter-spacing:.14em;text-transform:uppercase;margin:0 0 6px;color:var(--acc)}
-.hotel p{margin:0 0 10px;font-size:16px;color:var(--soft)}
+.hotel p{margin:0 auto 10px;font-size:16px;color:var(--soft)}
 .hotel .links{display:flex;flex-direction:column;align-items:center}
 .link{display:inline-flex;align-items:center;min-height:40px;font-size:16px;color:var(--acc);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 .cupon{margin:6px auto 22px;max-width:420px;text-align:center;border:2px dashed var(--empolvado);border-radius:14px;padding:20px 18px 22px;background:rgba(234,223,210,.18)}
@@ -381,8 +382,8 @@ body>nav{position:sticky;top:0}
     <p>Si estáis buscando alojamiento en el centro de Sevilla, os dejamos dos sugerencias de hoteles que ofrecen un <b>20% de descuento</b> para nuestros invitados, para utilizar del <b>1 al 6 de Septiembre</b>.</p>
     <p>Ambos están a poca distancia de la iglesia y del punto desde donde saldrán los autobuses.</p>
     <div class="hoteles">
-      <div class="hotel"><h3>Hotel Palacio Pinello</h3><p>C. Segovias, 1, 41004 Sevilla</p><div class="links"><a class="link" href="https://palaciopinello.com/es/sevilla/hotel-palacio-pinello"><i class="ico i-web" aria-hidden="true"></i>Web de Hotel Palacio Pinello</a><a class="link" href="https://www.google.com/maps/search/?api=1&query=Hotel+Palacio+Pinello+Calle+Segovias+1+Sevilla"><i class="ico i-mapa" aria-hidden="true"></i>Ver mapa</a></div></div>
-      <div class="hotel"><h3>Hotel The Honest</h3><p>C. San Pedro Mártir, 1, 41001 Sevilla</p><div class="links"><a class="link" href="https://honestsevillahotel.com/"><i class="ico i-web" aria-hidden="true"></i>Web de Hotel Honest Sevilla</a><a class="link" href="https://www.google.com/maps/search/?api=1&query=Hotel+The+Honest+Calle+San+Pedro+Martir+1+Sevilla"><i class="ico i-mapa" aria-hidden="true"></i>Ver mapa</a></div></div>
+      <div class="hotel"><img class="acuarela" src="hotel-pinello.jpg" alt="Acuarela de la terraza del Hotel Palacio Pinello con la Giralda al fondo" width="1100" height="889"><h3>Hotel Palacio Pinello</h3><p>C. Segovias, 1, 41004 Sevilla</p><div class="links"><a class="link" href="https://palaciopinello.com/es/sevilla/hotel-palacio-pinello"><i class="ico i-web" aria-hidden="true"></i>Web de Hotel Palacio Pinello</a><a class="link" href="https://www.google.com/maps/search/?api=1&query=Hotel+Palacio+Pinello+Calle+Segovias+1+Sevilla"><i class="ico i-mapa" aria-hidden="true"></i>Ver mapa</a></div></div>
+      <div class="hotel"><img class="acuarela" src="hotel-honest.jpg" alt="Acuarela de la fachada del Hotel The Honest" width="1100" height="889"><h3>Hotel The Honest</h3><p>C. San Pedro Mártir, 1, 41001 Sevilla</p><div class="links"><a class="link" href="https://honestsevillahotel.com/"><i class="ico i-web" aria-hidden="true"></i>Web de Hotel Honest Sevilla</a><a class="link" href="https://www.google.com/maps/search/?api=1&query=Hotel+The+Honest+Calle+San+Pedro+Martir+1+Sevilla"><i class="ico i-mapa" aria-hidden="true"></i>Ver mapa</a></div></div>
     </div>
     <div class="cupon">Para utilizar el código de descuento, solo tenéis que introducir<b>ANAYJAVIER</b>en el apartado de código de descuento al realizar la reserva.<br><button type="button" class="pill ghost" data-copy="ANAYJAVIER">Copiar código</button></div>
     <p>Tened en cuenta que el código de descuento no garantiza la disponibilidad de habitaciones.</p>
