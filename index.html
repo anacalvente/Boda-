@@ -54,7 +54,11 @@ a{color:var(--acc)}
 .cover h1{font:400 clamp(58px,16vw,112px)/1.05 var(--script);margin:10px 0 0;text-shadow:0 2px 18px rgba(60,16,24,.45);letter-spacing:0}
 .cover .fecha{font:400 clamp(20px,4.6vw,26px)/1 var(--serif);letter-spacing:.18em;margin:0}
 .cover .lugar{font:italic 400 18px/1 var(--serif);margin:12px 0 0;opacity:.92}
-.cover .down{background:url(etiqueta.png) center/100% 100% no-repeat;padding:14px 34px 12px;border-radius:0;color:#6E7A58!important;font-weight:600;text-shadow:none;filter:drop-shadow(0 6px 10px rgba(40,10,16,.3));border:0;cursor:pointer;font-family:inherit;position:absolute;left:50%;bottom:52px;transform:translateX(-50%);z-index:1;color:#FFF9F2;text-decoration:none;font-size:14px;letter-spacing:.2em;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:4px;min-height:44px}
+.cover .down{background:url(papel-antiguo.png) center/100% 100% no-repeat;padding:6px 26px 10px;border-radius:0;border:0;cursor:pointer;position:absolute;left:50%;bottom:48px;transform:translateX(-50%) rotate(-2deg);z-index:1;text-decoration:none;font:400 34px/1.1 var(--script);letter-spacing:0;text-transform:none;display:flex;align-items:center;justify-content:center;min-height:44px;filter:sepia(.35) saturate(.9) drop-shadow(0 5px 8px rgba(40,10,16,.35));animation:balanceo 4.5s ease-in-out infinite;transition:filter .25s}
+.cover .down:hover,.cover .down:focus-visible{animation-play-state:paused;filter:sepia(.2) drop-shadow(0 9px 12px rgba(40,10,16,.4))}
+.cover .down:active{transform:translateX(-50%) rotate(0) scale(.96)}
+@keyframes balanceo{0%,100%{transform:translateX(-50%) rotate(-2deg)}50%{transform:translateX(-50%) rotate(1.5deg) translateY(-2px)}}
+@media(prefers-reduced-motion:reduce){.cover .down{animation:none}}
 
 /* menú */
 nav{position:sticky;top:0;z-index:40;background:rgba(250,248,243,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
@@ -264,7 +268,7 @@ body>nav{position:sticky;top:0}
       <figure class="polar p-b"><img src="foto3.jpg" alt="Ana y Javier el día de la pedida"></figure>
     </div>
   </div>
-  <button type="button" class="down" data-ir="inicio">Entrar</button>
+  <button type="button" class="down" data-ir="inicio"><span class="acu">Entrar</span></button>
 </header>
 
 <div class="cuerpo">
